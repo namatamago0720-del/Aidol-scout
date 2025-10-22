@@ -1,0 +1,179 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2299.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.7px Arial; -webkit-text-stroke: #000000}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p2"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p2"><span class="s1">&lt;head&gt;</span></p>
+<p class="p2"><span class="s1">&lt;meta charset="UTF-8" /&gt;</span></p>
+<p class="p2"><span class="s1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</span></p>
+<p class="p2"><span class="s1">&lt;title&gt;Aidol Scout | Privacy Policy &amp; Terms of Service&lt;/title&gt;</span></p>
+<p class="p2"><span class="s1">&lt;style&gt;</span></p>
+<p class="p2"><span class="s1">  body {</span></p>
+<p class="p2"><span class="s1">    font-family: "Inter", Arial, sans-serif;</span></p>
+<p class="p2"><span class="s1">    line-height: 1.7;</span></p>
+<p class="p2"><span class="s1">    color: #333;</span></p>
+<p class="p2"><span class="s1">    background-color: #fafafa;</span></p>
+<p class="p2"><span class="s1">    margin: 0;</span></p>
+<p class="p2"><span class="s1">    padding: 0;</span></p>
+<p class="p2"><span class="s1">  }</span></p>
+<p class="p2"><span class="s1">  header {</span></p>
+<p class="p2"><span class="s1">    background: #111;</span></p>
+<p class="p2"><span class="s1">    color: #fff;</span></p>
+<p class="p2"><span class="s1">    text-align: center;</span></p>
+<p class="p2"><span class="s1">    padding: 40px 20px;</span></p>
+<p class="p2"><span class="s1">  }</span></p>
+<p class="p2"><span class="s1">  main {</span></p>
+<p class="p2"><span class="s1">    max-width: 900px;</span></p>
+<p class="p2"><span class="s1">    margin: 40px auto;</span></p>
+<p class="p2"><span class="s1">    background: #fff;</span></p>
+<p class="p2"><span class="s1">    padding: 40px 50px;</span></p>
+<p class="p2"><span class="s1">    border-radius: 12px;</span></p>
+<p class="p2"><span class="s1">    box-shadow: 0 4px 12px rgba(0,0,0,0.05);</span></p>
+<p class="p2"><span class="s1">  }</span></p>
+<p class="p2"><span class="s1">  h1 {</span></p>
+<p class="p2"><span class="s1">    text-align: center;</span></p>
+<p class="p2"><span class="s1">    font-size: 2.2em;</span></p>
+<p class="p2"><span class="s1">    margin-bottom: 10px;</span></p>
+<p class="p2"><span class="s1">  }</span></p>
+<p class="p2"><span class="s1">  h2 {</span></p>
+<p class="p2"><span class="s1">    border-left: 4px solid #0073e6;</span></p>
+<p class="p2"><span class="s1">    padding-left: 10px;</span></p>
+<p class="p2"><span class="s1">    margin-top: 40px;</span></p>
+<p class="p2"><span class="s1">    color: #111;</span></p>
+<p class="p2"><span class="s1">  }</span></p>
+<p class="p2"><span class="s1">  p, li {</span></p>
+<p class="p2"><span class="s1">    font-size: 1em;</span></p>
+<p class="p2"><span class="s1">    color: #444;</span></p>
+<p class="p2"><span class="s1">  }</span></p>
+<p class="p2"><span class="s1">  a {</span></p>
+<p class="p2"><span class="s1">    color: #0073e6;</span></p>
+<p class="p2"><span class="s1">    text-decoration: none;</span></p>
+<p class="p2"><span class="s1">  }</span></p>
+<p class="p2"><span class="s1">  a:hover {</span></p>
+<p class="p2"><span class="s1">    text-decoration: underline;</span></p>
+<p class="p2"><span class="s1">  }</span></p>
+<p class="p2"><span class="s1">  footer {</span></p>
+<p class="p2"><span class="s1">    background: #111;</span></p>
+<p class="p2"><span class="s1">    color: #bbb;</span></p>
+<p class="p2"><span class="s1">    text-align: center;</span></p>
+<p class="p2"><span class="s1">    padding: 30px;</span></p>
+<p class="p2"><span class="s1">    font-size: 0.9em;</span></p>
+<p class="p2"><span class="s1">    margin-top: 40px;</span></p>
+<p class="p2"><span class="s1">  }</span></p>
+<p class="p2"><span class="s1">  hr {</span></p>
+<p class="p2"><span class="s1">    border: none;</span></p>
+<p class="p2"><span class="s1">    border-top: 1px solid #ddd;</span></p>
+<p class="p2"><span class="s1">    margin: 60px 0;</span></p>
+<p class="p2"><span class="s1">  }</span></p>
+<p class="p2"><span class="s1">&lt;/style&gt;</span></p>
+<p class="p2"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p2"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1">&lt;header&gt;</span></p>
+<p class="p2"><span class="s1">  &lt;h1&gt;Aidol Scout Legal Policies&lt;/h1&gt;</span></p>
+<p class="p2"><span class="s1">  &lt;p&gt;Privacy Policy &amp; Terms of Service&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1">&lt;/header&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">&lt;main&gt;</span></p>
+<p class="p2"><span class="s1">  &lt;!-- PRIVACY POLICY --&gt;</span></p>
+<p class="p2"><span class="s1">  &lt;section id="privacy"&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;h2&gt;Privacy Policy&lt;/h2&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;&lt;strong&gt;Last updated:&lt;/strong&gt; October 22, 2025&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;p&gt;This Privacy Policy explains how Aidol Scout (“we”, “our”, “us”) collects, uses, and protects your information when you use our application and services (“Service”). By using the Service, you agree to this policy.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;1. Information We Collect&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;ul&gt;</span></p>
+<p class="p2"><span class="s1">      &lt;li&gt;&lt;strong&gt;Personal Data:&lt;/strong&gt; such as your email address.&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1">      &lt;li&gt;&lt;strong&gt;Usage Data:&lt;/strong&gt; such as IP address, device information, and app interaction data.&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;2. How We Use Information&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;ul&gt;</span></p>
+<p class="p2"><span class="s1">      &lt;li&gt;To provide, operate, and maintain our Service&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1">      &lt;li&gt;To analyze app usage and improve user experience&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1">      &lt;li&gt;To communicate updates, bug fixes, or new features&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;3. Third-Party Services&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;We may use external services such as Google Firebase and Google AdMob to improve performance and deliver ads. These services may collect data under their own policies:&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;ul&gt;</span></p>
+<p class="p2"><span class="s1">      &lt;li&gt;&lt;a href="https://policies.google.com/privacy" target="_blank"&gt;Google Privacy Policy&lt;/a&gt;&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1">      &lt;li&gt;&lt;a href="https://firebase.google.com/support/privacy" target="_blank"&gt;Firebase Privacy Policy&lt;/a&gt;&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;4. Data Retention &amp; Security&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;We retain data only as long as necessary and use reasonable safeguards to protect it. However, no online transmission is completely secure.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;5. Children’s Privacy&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;Our Service is not directed toward users under 13. We do not knowingly collect personal data from minors.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;6. Contact&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;If you have any questions regarding this Privacy Policy, please contact:&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;ul&gt;</span></p>
+<p class="p2"><span class="s1">      &lt;li&gt;Email: &lt;a href="mailto:riku.kaizuka0720@gmail.com"&gt;riku.kaizuka0720@gmail.com&lt;/a&gt;&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;/ul&gt;</span></p>
+<p class="p2"><span class="s1">  &lt;/section&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">  &lt;hr&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">  &lt;!-- TERMS OF SERVICE --&gt;</span></p>
+<p class="p2"><span class="s1">  &lt;section id="terms"&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;h2&gt;Terms of Service&lt;/h2&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;&lt;strong&gt;Last updated:&lt;/strong&gt; October 22, 2025&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;p&gt;Welcome to Aidol Scout! These Terms of Service (“Terms”) govern your use of our app and related services. By downloading or using the app, you agree to these Terms.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;1. Use of Service&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;You agree to use the Service responsibly and in compliance with applicable laws. You must not attempt unauthorized access or engage in harmful activities.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;2. Accounts&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;If you create an account, you are responsible for maintaining its confidentiality. Notify us immediately if you suspect unauthorized use.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;3. Intellectual Property&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;All content, logos, and materials within Aidol Scout are owned or licensed by us. You may not copy, modify, or distribute them without consent.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;4. Third-Party Links &amp; Services&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;Our Service may link to or rely on third-party platforms like Firebase or AdMob. We are not responsible for their content or practices.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;5. Limitation of Liability&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;We are not liable for damages, data loss, or interruptions arising from the use of our Service, to the fullest extent permitted by law.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;6. Termination&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;We may suspend or terminate your account or access if you violate these Terms or misuse the Service.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;7. Changes to Terms&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;We may update these Terms periodically. Updates become effective immediately upon posting on this page.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">    &lt;h3&gt;8. Contact&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;p&gt;For any inquiries regarding these Terms, please contact:&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;ul&gt;</span></p>
+<p class="p2"><span class="s1">      &lt;li&gt;Email: &lt;a href="mailto:riku.kaizuka0720@gmail.com"&gt;riku.kaizuka0720@gmail.com&lt;/a&gt;&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1">    &lt;/ul&gt;</span></p>
+<p class="p2"><span class="s1">  &lt;/section&gt;</span></p>
+<p class="p2"><span class="s1">&lt;/main&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">&lt;footer&gt;</span></p>
+<p class="p2"><span class="s1">  © 2025 Aidol Scout. All rights reserved.&lt;br&gt;</span></p>
+<p class="p2"><span class="s1">  &lt;a href="#privacy" style="color:#bbb;"&gt;Privacy Policy&lt;/a&gt; |</span></p>
+<p class="p2"><span class="s1">  &lt;a href="#terms" style="color:#bbb;"&gt;Terms of Service&lt;/a&gt;</span></p>
+<p class="p2"><span class="s1">&lt;/footer&gt;</span></p>
+<p class="p2"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p2"><span class="s1">&lt;/html&gt;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p3"><span class="s1"></span><br></p>
+</body>
+</html>
